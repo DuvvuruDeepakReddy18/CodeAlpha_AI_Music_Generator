@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from codealpha_ai.music_generation import MarkovMusicGenerator, save_midi
+from music_generator.music_generation import MarkovMusicGenerator, save_midi
 
 
 class MusicGenerationTests(unittest.TestCase):

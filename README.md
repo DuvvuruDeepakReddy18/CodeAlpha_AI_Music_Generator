@@ -1,6 +1,6 @@
-# CodeAlpha_AI_Music_Generator
+# AI Music Generator
 
-Music Generation with AI for the CodeAlpha Artificial Intelligence internship.
+Standalone AI music generation project with MIDI export.
 
 ## Features
 
@@ -36,7 +36,7 @@ streamlit run apps/music_generation_app.py
 
 ## Files
 
-- `codealpha_ai/music_generation.py` - music model and MIDI writer
+- `music_generator/music_generation.py` - music model and MIDI writer
 - `data/sample_melodies.json` - sample note sequences
 - `apps/music_generation_app.py` - Streamlit interface
 - `tests/test_music_generation.py` - automated tests

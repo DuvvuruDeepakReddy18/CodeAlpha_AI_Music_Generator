@@ -6,14 +6,14 @@ sys.path.append(str(Path(__file__).resolve().parents[1]))
 
 import streamlit as st
 
-from codealpha_ai.music_generation import MarkovMusicGenerator, save_midi
+from music_generator.music_generation import MarkovMusicGenerator, save_midi
 
 
 ROOT = Path(__file__).resolve().parents[1]
 MELODY_PATH = ROOT / "data" / "sample_melodies.json"
 
 
-st.set_page_config(page_title="CodeAlpha Music Generator", page_icon="AI", layout="centered")
+st.set_page_config(page_title="AI Music Generator", page_icon="AI", layout="centered")
 st.title("Music Generation with AI")
 
 payload = json.loads(MELODY_PATH.read_text(encoding="utf-8"))

@@ -1,7 +1,7 @@
 from pathlib import Path
 import json
 
-from codealpha_ai.music_generation import MarkovMusicGenerator, save_midi
+from music_generator.music_generation import MarkovMusicGenerator, save_midi
 
 
 def main() -> None:
